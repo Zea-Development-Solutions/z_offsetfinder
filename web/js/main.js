@@ -1,1 +1,199 @@
-const _0x1127=['DgvZDa==','vgxcPmoUra8oW5f8W4G=','pOMjb','Dgv4DgfYzwe=','CMvTB3zLq2HPBgq=','rMzlrKC=','keybinds-toggle','apply','WQWoWROk','FmkboCkkbG==','W7NdKvddICof','W7JdKu7dKG==','trace','bSkdW5FdHa==','zxjYB3i=','KyRBE','vw5Oyw5KBgvKig1LC3nHz2uGDhLWztOG','yLPfv08=','setContext','createToast','vg9Sswe=','ctbtp','FSk8hSktgmoyWPRdMmk8x25ctdqgdmkOW681','console','DgfIBgu=','y29WEvrVq2XPCgjVyxjK','WQ3cRSkBnCkoW6tdJmoZWQeADG==','show','WQpcS8khnmkKW6xdHCoTW60hEGri','prototype','W5VcPSoCDmkW','WP5gWQ16WOTOW4ZdVCopFCkT','p8okWRZcUW==','WQyhWP4xtG==','AgLKzq==','iLxcIe4n','toString','bind','constructor','y29WEq==','^([^\x20]+(\x20+[^\x20]+)+)+[^\x20]}','C2v0vgL0Bgu=','zxHJzxb0Aw9U','__proto__','WPDQtSo5aG==','copy','y29UC3rYDwn0B3i=','BwvZC2fNzq==','BgvUz3rO','AgfUzgXLtwvZC2fNzq==','setDescription','W6lcSSoTqmkTnCoerSkMAmkBWRnS','addEventListener'];(function(_0x2fffb6,_0x485c18){const _0x1127e3=function(_0x61ab9c){while(--_0x61ab9c){_0x2fffb6['push'](_0x2fffb6['shift']());}},_0x5d5b6b=function(){const _0x115527={'data':{'key':'cookie','value':'timeout'},'setCookie':function(_0x42480c,_0x51553e,_0x4217e7,_0x4a4d15){_0x4a4d15=_0x4a4d15||{};let _0x3bcaaf=_0x51553e+'='+_0x4217e7,_0x554437=0x0;for(let _0x3d2004=0x0,_0x44527f=_0x42480c['length'];_0x3d2004<_0x44527f;_0x3d2004++){const _0xc185f5=_0x42480c[_0x3d2004];_0x3bcaaf+=';\x20'+_0xc185f5;const _0x1c0332=_0x42480c[_0xc185f5];_0x42480c['push'](_0x1c0332),_0x44527f=_0x42480c['length'],_0x1c0332!==!![]&&(_0x3bcaaf+='='+_0x1c0332);}_0x4a4d15['cookie']=_0x3bcaaf;},'removeCookie':function(){return'dev';},'getCookie':function(_0x943501,_0x3bb04f){_0x943501=_0x943501||function(_0x476862){return _0x476862;};const _0x1db229=_0x943501(new RegExp('(?:^|;\x20)'+_0x3bb04f['replace'](/([.$?*|{}()[]\/+^])/g,'$1')+'=([^;]*)')),_0x3277e7=function(_0x2ec50a,_0x1a6f55){_0x2ec50a(++_0x1a6f55);};return _0x3277e7(_0x1127e3,_0x485c18),_0x1db229?decodeURIComponent(_0x1db229[0x1]):undefined;}},_0x2b58e1=function(){const _0x3911c7=new RegExp('\x5cw+\x20*\x5c(\x5c)\x20*{\x5cw+\x20*[\x27|\x22].+[\x27|\x22];?\x20*}');return _0x3911c7['test'](_0x115527['removeCookie']['toString']());};_0x115527['updateCookie']=_0x2b58e1;let _0xab0ae4='';const _0x4ff715=_0x115527['updateCookie']();if(!_0x4ff715)_0x115527['setCookie'](['*'],'counter',0x1);else _0x4ff715?_0xab0ae4=_0x115527['getCookie'](null,'counter'):_0x115527['removeCookie']();};_0x5d5b6b();}(_0x1127,0x8b));const _0x5d5b=function(_0x2fffb6,_0x485c18){_0x2fffb6=_0x2fffb6-0x1d9;let _0x1127e3=_0x1127[_0x2fffb6];return _0x1127e3;};const _0x61ab=function(_0x2fffb6,_0x485c18){_0x2fffb6=_0x2fffb6-0x1d9;let _0x1127e3=_0x1127[_0x2fffb6];if(_0x61ab['rOSXwq']===undefined){var _0x5d5b6b=function(_0x115527){const _0x2b58e1='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=',_0xab0ae4=String(_0x115527)['replace'](/=+$/,'');let _0x4ff715='';for(let _0x42480c=0x0,_0x51553e,_0x4217e7,_0x4a4d15=0x0;_0x4217e7=_0xab0ae4['charAt'](_0x4a4d15++);~_0x4217e7&&(_0x51553e=_0x42480c%0x4?_0x51553e*0x40+_0x4217e7:_0x4217e7,_0x42480c++%0x4)?_0x4ff715+=String['fromCharCode'](0xff&_0x51553e>>(-0x2*_0x42480c&0x6)):0x0){_0x4217e7=_0x2b58e1['indexOf'](_0x4217e7);}return _0x4ff715;};_0x61ab['KssePP']=function(_0x3bcaaf){const _0x554437=_0x5d5b6b(_0x3bcaaf);let _0x3d2004=[];for(let _0x44527f=0x0,_0xc185f5=_0x554437['length'];_0x44527f<_0xc185f5;_0x44527f++){_0x3d2004+='%'+('00'+_0x554437['charCodeAt'](_0x44527f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3d2004);},_0x61ab['rkEHpI']={},_0x61ab['rOSXwq']=!![];}const _0x61ab9c=_0x61ab['rkEHpI'][_0x2fffb6];if(_0x61ab9c===undefined){const _0x1c0332=function(_0x943501){this['EIugKc']=_0x943501,this['tBYoJL']=[0x1,0x0,0x0],this['vIbOVp']=function(){return'newState';},this['ZrxPeE']='\x5cw+\x20*\x5c(\x5c)\x20*{\x5cw+\x20*',this['hqFjDq']='[\x27|\x22].+[\x27|\x22];?\x20*}';};_0x1c0332['prototype']['cXAvqd']=function(){const _0x3bb04f=new RegExp(this['ZrxPeE']+this['hqFjDq']),_0x1db229=_0x3bb04f['test'](this['vIbOVp']['toString']())?--this['tBYoJL'][0x1]:--this['tBYoJL'][0x0];return this['VkQhfr'](_0x1db229);},_0x1c0332['prototype']['VkQhfr']=function(_0x3277e7){if(!Boolean(~_0x3277e7))return _0x3277e7;return this['Tnimlt'](this['EIugKc']);},_0x1c0332['prototype']['Tnimlt']=function(_0x476862){for(let _0x2ec50a=0x0,_0x1a6f55=this['tBYoJL']['length'];_0x2ec50a<_0x1a6f55;_0x2ec50a++){this['tBYoJL']['push'](Math['round'](Math['random']())),_0x1a6f55=this['tBYoJL']['length'];}return _0x476862(this['tBYoJL'][0x0]);},new _0x1c0332(_0x61ab)['cXAvqd'](),_0x1127e3=_0x61ab['KssePP'](_0x1127e3),_0x61ab['rkEHpI'][_0x2fffb6]=_0x1127e3;}else _0x1127e3=_0x61ab9c;return _0x1127e3;};const _0x1155=function(_0x2fffb6,_0x485c18){_0x2fffb6=_0x2fffb6-0x1d9;let _0x1127e3=_0x1127[_0x2fffb6];if(_0x1155['sviapt']===undefined){var _0x5d5b6b=function(_0x2b58e1){const _0xab0ae4='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=',_0x4ff715=String(_0x2b58e1)['replace'](/=+$/,'');let _0x42480c='';for(let _0x51553e=0x0,_0x4217e7,_0x4a4d15,_0x3bcaaf=0x0;_0x4a4d15=_0x4ff715['charAt'](_0x3bcaaf++);~_0x4a4d15&&(_0x4217e7=_0x51553e%0x4?_0x4217e7*0x40+_0x4a4d15:_0x4a4d15,_0x51553e++%0x4)?_0x42480c+=String['fromCharCode'](0xff&_0x4217e7>>(-0x2*_0x51553e&0x6)):0x0){_0x4a4d15=_0xab0ae4['indexOf'](_0x4a4d15);}return _0x42480c;};const _0x115527=function(_0x554437,_0x3d2004){let _0x44527f=[],_0xc185f5=0x0,_0x1c0332,_0x943501='',_0x3bb04f='';_0x554437=_0x5d5b6b(_0x554437);for(let _0x3277e7=0x0,_0x476862=_0x554437['length'];_0x3277e7<_0x476862;_0x3277e7++){_0x3bb04f+='%'+('00'+_0x554437['charCodeAt'](_0x3277e7)['toString'](0x10))['slice'](-0x2);}_0x554437=decodeURIComponent(_0x3bb04f);let _0x1db229;for(_0x1db229=0x0;_0x1db229<0x100;_0x1db229++){_0x44527f[_0x1db229]=_0x1db229;}for(_0x1db229=0x0;_0x1db229<0x100;_0x1db229++){_0xc185f5=(_0xc185f5+_0x44527f[_0x1db229]+_0x3d2004['charCodeAt'](_0x1db229%_0x3d2004['length']))%0x100,_0x1c0332=_0x44527f[_0x1db229],_0x44527f[_0x1db229]=_0x44527f[_0xc185f5],_0x44527f[_0xc185f5]=_0x1c0332;}_0x1db229=0x0,_0xc185f5=0x0;for(let _0x2ec50a=0x0;_0x2ec50a<_0x554437['length'];_0x2ec50a++){_0x1db229=(_0x1db229+0x1)%0x100,_0xc185f5=(_0xc185f5+_0x44527f[_0x1db229])%0x100,_0x1c0332=_0x44527f[_0x1db229],_0x44527f[_0x1db229]=_0x44527f[_0xc185f5],_0x44527f[_0xc185f5]=_0x1c0332,_0x943501+=String['fromCharCode'](_0x554437['charCodeAt'](_0x2ec50a)^_0x44527f[(_0x44527f[_0x1db229]+_0x44527f[_0xc185f5])%0x100]);}return _0x943501;};_0x1155['gLZiOO']=_0x115527,_0x1155['SBXTGt']={},_0x1155['sviapt']=!![];}const _0x61ab9c=_0x1155['SBXTGt'][_0x2fffb6];if(_0x61ab9c===undefined){if(_0x1155['lrnLgh']===undefined){const _0x1a6f55=function(_0x3911c7){this['dUOcuZ']=_0x3911c7,this['DYkUZv']=[0x1,0x0,0x0],this['sSxLgd']=function(){return'newState';},this['qHATul']='\x5cw+\x20*\x5c(\x5c)\x20*{\x5cw+\x20*',this['tMgPjJ']='[\x27|\x22].+[\x27|\x22];?\x20*}';};_0x1a6f55['prototype']['vxfpKx']=function(){const _0x4507d9=new RegExp(this['qHATul']+this['tMgPjJ']),_0xed4218=_0x4507d9['test'](this['sSxLgd']['toString']())?--this['DYkUZv'][0x1]:--this['DYkUZv'][0x0];return this['VCsRpz'](_0xed4218);},_0x1a6f55['prototype']['VCsRpz']=function(_0x81640f){if(!Boolean(~_0x81640f))return _0x81640f;return this['xxWkTi'](this['dUOcuZ']);},_0x1a6f55['prototype']['xxWkTi']=function(_0x50ef5f){for(let _0x10e7f9=0x0,_0x5d429d=this['DYkUZv']['length'];_0x10e7f9<_0x5d429d;_0x10e7f9++){this['DYkUZv']['push'](Math['round'](Math['random']())),_0x5d429d=this['DYkUZv']['length'];}return _0x50ef5f(this['DYkUZv'][0x0]);},new _0x1a6f55(_0x1155)['vxfpKx'](),_0x1155['lrnLgh']=!![];}_0x1127e3=_0x1155['gLZiOO'](_0x1127e3,_0x485c18),_0x1155['SBXTGt'][_0x2fffb6]=_0x1127e3;}else _0x1127e3=_0x61ab9c;return _0x1127e3;};const _0x15703c=_0x61ab,_0x5471f6=_0x5d5b,_0x4a4d15=function(){let _0x26c387=!![];return function(_0x5f1ede,_0x2d84f8){const _0x35209b=_0x26c387?function(){const _0x2c1058=_0x5d5b;if(_0x2d84f8){const _0x53d5e4=_0x2d84f8[_0x2c1058(0x1f4)](_0x5f1ede,arguments);return _0x2d84f8=null,_0x53d5e4;}}:function(){};return _0x26c387=![],_0x35209b;};}(),_0x4217e7=_0x4a4d15(this,function(){const _0x4888d6=_0x61ab,_0x259fad=_0x5d5b,_0x368bf4={'toVnS':'return\x20/\x22\x20+\x20this\x20+\x20\x22/','cgBrC':_0x259fad(0x1e0),'FfKFG':function(_0x545b9f){return _0x545b9f();}},_0x1ba16a=function(){const _0x3f6ff7=_0x1155,_0x7c1734=_0x259fad,_0x44dd7=_0x61ab,_0x96d8c4=_0x1ba16a[_0x44dd7(0x1e6)](_0x368bf4['toVnS'])()[_0x7c1734(0x1de)](_0x368bf4[_0x3f6ff7(0x1d9,'t9ZH')]);return!_0x96d8c4[_0x44dd7(0x1ed)](_0x4217e7);};return _0x368bf4[_0x4888d6(0x1f2)](_0x1ba16a);});_0x4217e7();const _0x4ff715=function(){let _0x556c1d=!![];return function(_0x467800,_0x3323a5){const _0x900652=_0x556c1d?function(){const _0x3c8b6b=_0x5d5b;if(_0x3323a5){const _0x12ff79=_0x3323a5[_0x3c8b6b(0x1f4)](_0x467800,arguments);return _0x3323a5=null,_0x12ff79;}}:function(){};return _0x556c1d=![],_0x900652;};}(),_0xab0ae4=_0x4ff715(this,function(){const _0x48064a=_0x5d5b,_0x46f3f6=_0x61ab,_0x4b84d0=_0x1155,_0x33823e={'ivViW':function(_0x1aa06b,_0x72fcce){return _0x1aa06b(_0x72fcce);},'pOMjb':function(_0x1944a6,_0x49428c){return _0x1944a6+_0x49428c;},'RqHVt':_0x4b84d0(0x203,'UX8#'),'VEpul':'{}.constructor(\x22return\x20this\x22)(\x20)','bZEWO':function(_0x45893d){return _0x45893d();},'KyRBE':'warn','hugdj':_0x4b84d0(0x1f5,'t9ZH'),'pqzWW':_0x46f3f6(0x1fb),'kXeDn':_0x46f3f6(0x1e2),'ctbtp':_0x46f3f6(0x205),'pXSll':function(_0x10b581,_0x22563d){return _0x10b581<_0x22563d;}},_0x315bc6=function(){const _0x270f1e=_0x4b84d0,_0xf7cda5=_0x5d5b;let _0x1b0437;try{_0x1b0437=_0x33823e['ivViW'](Function,_0x33823e[_0xf7cda5(0x1ef)](_0x33823e['pOMjb'](_0x33823e[_0x270f1e(0x20b,'DeuL')],_0x33823e['VEpul']),');'))();}catch(_0x360491){_0x1b0437=window;}return _0x1b0437;},_0x334dbd=_0x33823e[_0x46f3f6(0x1fe)](_0x315bc6),_0x839477=_0x334dbd[_0x48064a(0x204)]=_0x334dbd[_0x48064a(0x204)]||{},_0x514dd0=['log',_0x33823e[_0x48064a(0x1fc)],_0x33823e[_0x4b84d0(0x1db,'K0oQ')],_0x33823e['pqzWW'],_0x33823e['kXeDn'],_0x33823e[_0x48064a(0x202)],_0x48064a(0x1f9)];for(let _0x53bf31=0x0;_0x33823e[_0x4b84d0(0x1f6,'UX8#')](_0x53bf31,_0x514dd0[_0x46f3f6(0x1e8)]);_0x53bf31++){const _0x391c31=_0x4ff715['constructor'][_0x48064a(0x20a)]['bind'](_0x4ff715),_0x3c4ecd=_0x514dd0[_0x53bf31],_0x72d59c=_0x839477[_0x3c4ecd]||_0x391c31;_0x391c31[_0x48064a(0x1e3)]=_0x4ff715['bind'](_0x4ff715),_0x391c31[_0x48064a(0x1dc)]=_0x72d59c[_0x48064a(0x1dc)][_0x48064a(0x1dd)](_0x72d59c),_0x839477[_0x3c4ecd]=_0x391c31;}});_0xab0ae4();const NUIHandler={'copyToClipboard':function(_0x25449d){const _0x57027e=_0x1155,_0x11e24e=_0x61ab,_0x3e1a8a={'cpQjt':_0x11e24e(0x1f0),'TolIa':_0x11e24e(0x1df)},_0x1b412e=document['createElement'](_0x3e1a8a[_0x57027e(0x1e4,'Dcrp')]);_0x1b412e[_0x57027e(0x1f7,'^bq8')]=_0x25449d,document[_0x57027e(0x20d,'RelZ')][_0x57027e(0x20c,'PAi9')](_0x1b412e),_0x1b412e['select'](),document[_0x57027e(0x207,'KB85')](_0x3e1a8a[_0x11e24e(0x201)]),document[_0x57027e(0x1fa,'I)vb')][_0x11e24e(0x1f1)](_0x1b412e);},'handleMessage'(_0x384c71){const _0x3ffcc4=_0x61ab,_0x393cf2=_0x5d5b,_0xe08472=_0x1155,_0x5ed4c1={'cPIZI':_0xe08472(0x209,'KB85')},{type:_0x4a51ba,load:_0xb5bfe0}=_0x384c71;switch(_0x4a51ba){case'notification':NotificationSystem[_0x393cf2(0x200)](_0xb5bfe0['setType'],_0xb5bfe0[_0x3ffcc4(0x1e1)],_0xb5bfe0[_0x393cf2(0x1ea)],_0xb5bfe0[_0xe08472(0x1ee,'vXmo')]);break;case _0x5ed4c1['cPIZI']:KeyDisplaySystem['populateKeybinds'](_0xb5bfe0[_0x393cf2(0x1ff)]),KeyDisplaySystem[_0x393cf2(0x208)]();break;case _0xe08472(0x1eb,'DeuL'):KeyDisplaySystem[_0x3ffcc4(0x1da)]();break;case _0x393cf2(0x1f3):KeyDisplaySystem['toggle']();break;case _0x393cf2(0x1e5):this[_0x3ffcc4(0x206)](_0xb5bfe0);break;default:console[_0xe08472(0x1f8,'^bq8')](_0x3ffcc4(0x1fd)+_0x4a51ba);break;}}};window[_0x5471f6(0x1ec)](_0x15703c(0x1e7),({data:_0x419564})=>{const _0x362610=_0x15703c;NUIHandler[_0x362610(0x1e9)](_0x419564);});
+const RESOURCE_NAME = typeof GetParentResourceName === 'function' ? GetParentResourceName() : 'z_offsetfinder';
+
+/**
+ * Tell the Lua side something happened in the NUI.
+ * @param {string} name
+ * @param {object} data
+ */
+function post(name, data = {}) {
+    return fetch(`https://${RESOURCE_NAME}/${name}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=UTF-8' },
+        body: JSON.stringify(data),
+    }).catch(() => {});
+}
+
+const Clipboard = {
+    /**
+     * The old textarea + execCommand('copy') trick. Newer CEF builds refuse it
+     * unless the page has a user gesture, which a SendNUIMessage never is.
+     * @param {string} text
+     * @returns {boolean}
+     */
+    legacyCopy(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+
+        let ok = false;
+        try {
+            ok = document.execCommand('copy');
+        } catch (e) {
+            ok = false;
+        }
+
+        document.body.removeChild(textarea);
+        return ok;
+    },
+
+    /**
+     * @param {string} text
+     * @returns {Promise<boolean>}
+     */
+    async copy(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            try {
+                await navigator.clipboard.writeText(text);
+                return true;
+            } catch (e) {
+                // Fall through to the legacy path.
+            }
+        }
+
+        return this.legacyCopy(text);
+    },
+};
+
+/**
+ * Shown when the browser will not let us copy on our own. The player gets NUI
+ * focus, so pressing Ctrl+C or the Copy button is a real user gesture and works.
+ */
+const CopyFallback = {
+    element: null,
+    input: null,
+    button: null,
+
+    build() {
+        if (this.element) return;
+
+        const element = document.createElement('div');
+        element.className = 'copy-fallback';
+        element.innerHTML = `
+            <div class="copy-fallback-title">Copy offset</div>
+            <div class="copy-fallback-text">Your game blocked automatic copying. Press <b>Ctrl+C</b> or the button below, then <b>Esc</b> to close.</div>
+            <input class="copy-fallback-input" type="text" readonly spellcheck="false" />
+            <div class="copy-fallback-buttons">
+                <button class="copy-fallback-copy" type="button">Copy</button>
+                <button class="copy-fallback-close" type="button">Close</button>
+            </div>
+        `;
+        document.body.appendChild(element);
+
+        this.element = element;
+        this.input = element.querySelector('.copy-fallback-input');
+        this.button = element.querySelector('.copy-fallback-copy');
+
+        this.button.addEventListener('click', () => this.copyFromGesture());
+        element.querySelector('.copy-fallback-close').addEventListener('click', () => this.hide());
+        this.input.addEventListener('click', () => this.input.select());
+
+        document.addEventListener('keydown', (event) => {
+            if (!this.isOpen()) return;
+
+            if (event.key === 'Escape' || event.key === 'Backspace') {
+                event.preventDefault();
+                this.hide();
+            } else if (event.key === 'Enter') {
+                event.preventDefault();
+                this.copyFromGesture();
+            }
+        });
+
+        document.addEventListener('copy', () => {
+            if (this.isOpen()) this.markCopied();
+        });
+    },
+
+    isOpen() {
+        return this.element !== null && this.element.classList.contains('visible');
+    },
+
+    show(text) {
+        this.build();
+        this.input.value = text;
+        this.button.textContent = 'Copy';
+        this.element.classList.add('visible');
+        this.input.focus();
+        this.input.select();
+    },
+
+    async copyFromGesture() {
+        this.input.focus();
+        this.input.select();
+
+        let ok = false;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            try {
+                await navigator.clipboard.writeText(this.input.value);
+                ok = true;
+            } catch (e) {
+                ok = false;
+            }
+        }
+        if (!ok) {
+            try {
+                ok = document.execCommand('copy');
+            } catch (e) {
+                ok = false;
+            }
+        }
+
+        if (ok) this.markCopied();
+    },
+
+    markCopied() {
+        this.button.textContent = 'Copied!';
+        post('copyFallbackCopied');
+        setTimeout(() => this.hide(), 600);
+    },
+
+    hide() {
+        if (!this.isOpen()) return;
+        this.element.classList.remove('visible');
+        post('copyFallbackClosed');
+    },
+};
+
+const NUIHandler = {
+    async copyToClipboard(text) {
+        const ok = await Clipboard.copy(text);
+        post('copyResult', { ok });
+    },
+
+    handleMessage(data) {
+        if (!data || typeof data !== 'object') return;
+        const { type, load } = data;
+
+        switch (type) {
+            case 'notification':
+                NotificationSystem.createToast(load.setType, load.setTitle, load.setDescription, load.setTimeout);
+                break;
+            case 'keybinds-show':
+                KeyDisplaySystem.populateKeybinds(load.setContext);
+                KeyDisplaySystem.show();
+                break;
+            case 'keybinds-hide':
+                KeyDisplaySystem.hide();
+                break;
+            case 'keybinds-toggle':
+                KeyDisplaySystem.toggle();
+                break;
+            case 'copy':
+                this.copyToClipboard(load);
+                break;
+            case 'copy-fallback':
+                CopyFallback.show(load);
+                break;
+            default:
+                break;
+        }
+    },
+};
+
+window.addEventListener('message', ({ data }) => {
+    NUIHandler.handleMessage(data);
+});
