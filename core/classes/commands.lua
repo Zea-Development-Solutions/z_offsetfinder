@@ -52,7 +52,8 @@ RegisterCommand(Command.commands.toggle_finder.input, function()
         })
     end
 
-    if Resource.isFinderActive == false then
+    local activate = not Resource.isFinderActive
+    if activate then
         Resource.currentVehicle = vehicle
         Resource.setOpacity(vehicle, 80)
 
@@ -61,14 +62,17 @@ RegisterCommand(Command.commands.toggle_finder.input, function()
         Resource.finderReset()
     end
 
-    Resource.isFinderActive = not Resource.isFinderActive
+    Resource.isFinderActive = activate
     Nui.notification(2500, {
         setTitle = "Info",
         setDescription = ("Finder Mode set to: %s"):format(tostring(Resource.isFinderActive)),
         setType = Enum.eNotificationTypes.info,
     })
 
-    CreateThread(function()
-        Resource.finderThread(player_ped)
-    end)
+    -- Only start the loop when turning on; a second loop would double the move speed.
+    if activate then
+        CreateThread(function()
+            Resource.finderThread(player_ped)
+        end)
+    end
 end, false)
