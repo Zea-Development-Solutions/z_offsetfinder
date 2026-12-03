@@ -145,6 +145,7 @@ local function finder_thread(player_ped)
                 setDescription = ("Finder Mode set to: %s"):format(tostring(Resource.isFinderActive)),
                 setType = Enum.eNotificationTypes.info,
             })
+            break
         end
 
         for _, control_index in pairs(keys_to_disable) do
@@ -172,16 +173,7 @@ local function finder_thread(player_ped)
                 setType = Enum.eNotificationTypes.info,
             })
         elseif IsDisabledControlJustPressed(0, enum[cfg.Keybinds.save]) then
-            SendNUIMessage({
-                type = "copy",
-                load = ("vector3(%f, %f, %f)"):format(_offset.x, _offset.y, _offset.z),
-            })
-
-            Nui.notification(2500, {
-                setTitle = "Success",
-                setDescription = "Copied to your clipboard! Pease use CTRL+V.",
-                setType = Enum.eNotificationTypes.success,
-            })
+            Nui.copy(("vector3(%f, %f, %f)"):format(_offset.x, _offset.y, _offset.z))
         end
 
         Wait(0)
