@@ -1,10 +1,5 @@
 const RESOURCE_NAME = typeof GetParentResourceName === 'function' ? GetParentResourceName() : 'z_offsetfinder';
 
-/**
- * Tell the Lua side something happened in the NUI.
- * @param {string} name
- * @param {object} data
- */
 function post(name, data = {}) {
     return fetch(`https://${RESOURCE_NAME}/${name}`, {
         method: 'POST',
@@ -14,12 +9,6 @@ function post(name, data = {}) {
 }
 
 const Clipboard = {
-    /**
-     * The old textarea + execCommand('copy') trick. Newer CEF builds refuse it
-     * unless the page has a user gesture, which a SendNUIMessage never is.
-     * @param {string} text
-     * @returns {boolean}
-     */
     legacyCopy(text) {
         const textarea = document.createElement('textarea');
         textarea.value = text;
@@ -40,28 +29,18 @@ const Clipboard = {
         return ok;
     },
 
-    /**
-     * @param {string} text
-     * @returns {Promise<boolean>}
-     */
     async copy(text) {
         if (navigator.clipboard && navigator.clipboard.writeText) {
             try {
                 await navigator.clipboard.writeText(text);
                 return true;
-            } catch (e) {
-                // Fall through to the legacy path.
-            }
+            } catch (e) {}
         }
 
         return this.legacyCopy(text);
     },
 };
 
-/**
- * Shown when the browser will not let us copy on our own. The player gets NUI
- * focus, so pressing Ctrl+C or the Copy button is a real user gesture and works.
- */
 const CopyFallback = {
     element: null,
     input: null,

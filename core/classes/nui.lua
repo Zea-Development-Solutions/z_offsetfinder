@@ -56,14 +56,8 @@ end
 
 Nui.keybinds = display_keybinds
 
----@type string?
 local pending_copy = nil
 
---- Copy text to the player's clipboard. The NUI tells us whether it worked;
---- newer FiveM/CEF builds can refuse a copy that is not started by a key press
---- or click in the page, so we fall back to a focused box where Ctrl+C works.
---- The value is always printed to the F8 console as well.
----@param text string
 local function copy_to_clipboard(text)
     pending_copy = text
     print(("[%s] offset: %s"):format(Resource.name, text))

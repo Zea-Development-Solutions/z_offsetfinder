@@ -69,7 +69,6 @@ RegisterCommand(Command.commands.toggle_finder.input, function()
         setType = Enum.eNotificationTypes.info,
     })
 
-    -- Only start the loop when turning on; a second loop would double the move speed.
     if activate then
         CreateThread(function()
             Resource.finderThread(player_ped)
